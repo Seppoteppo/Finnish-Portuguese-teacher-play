@@ -1,0 +1,20 @@
+Trem Bão tarinakuvat (G11, 14.12.2026). Yksi tiedosto = yksi piirros, SVG, viewBox 160 x 160, ei tekstiä.
+
+Alkuperä: kurssiprojektin omat piirrokset, tehty Tottakai-kurssille (tottakai/assets/tarinakuvat/, AV-073 sarja 2).
+Kopioitu tänne sellaisinaan, koska kurssit eivät jaa tiedostoja (AV-063). Tiedostonimet ovat Tottakain
+nimet (tNN-n), jotta alkuperä löytyy. Vain kuvat, joiden kohtaus sopii Trem Bãon tarinaan, on otettu mukaan;
+Tottakain omia henkilöitä ei nimetä Trem Bãon alt-teksteissä.
+Muutos: Jayn hiukset on vaihdettu ruskeista vaaleiksi (#4E2A16 → #D9B35C, sama väri kuin Jayn hahmokuvassa
+assets/hahmot.js), koska Trem Bão kuvaa Jayn vaaleaksi (l17, k04: "o cabelo dele é loiro"). Muuta ei ole muutettu.
+
+  t02-1, t02-2   Sörnäisten metroasema ja metro
+  t03-1, t03-2   Hakaniemen kauppahalli, leipä- ja juustotiski
+  t05-1, t05-2   Purjon olohuone, kahvi ja Pertin kuva
+  t06-1, t06-2   Sohvalla: kuvat puhelimessa ja kivi hyllyllä
+  t07-1, t07-2   Työpaikkaruokala Otaniemessä
+  t08-1, t08-2   Asuntonäyttö: välittäjä, Purjo, Maia ja Jay
+  t09-1, t09-2   Joulukuun pimeä iltapäivä; talvivaatteet eteisessä
+  t12-1, t12-2   Savassi: vaatekaupan ikkuna; sovituskoppi ja peili
+  t13-1          Aamu Maian vanhempien keittiössä
+  t16-1, t16-2   Martan tehtävälista jääkaapin ovessa; juhlat ja tanssi
+  t20-1          Purjo ottaa Maian perheen vastaan kesällä
